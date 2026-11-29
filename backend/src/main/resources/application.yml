@@ -13,6 +13,7 @@ spring:
     create-schemas: true
 app:
   jwt:
-    secret: ${JWT_SECRET:change-me-to-a-long-random-string-at-least-32-chars}
+    # Required. No default on purpose, so the app never runs with a guessable signing key.
+    secret: ${JWT_SECRET}
     ttl-minutes: 720
   cors-origin: ${CORS_ORIGIN:http://localhost:5173}

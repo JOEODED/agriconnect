@@ -1,0 +1,15 @@
+Copyright (c) 2026 JOEODED. All rights reserved.
+
+This source code is proprietary. No permission is granted to copy, modify,
+distribute, sublicense or sell this software or any part of it without the
+written permission of the copyright holder.
+
+The software is provided "as is", without warranty of any kind, express or
+implied, including but not limited to warranties of merchantability, fitness
+for a particular purpose and non-infringement. In no event shall the copyright
+holder be liable for any claim, damages or other liability arising from the use
+of the software.
+
+Third-party libraries used by this project (Spring Boot, React, Vite, Tailwind
+CSS, PostgreSQL JDBC driver and others) remain under their own open-source
+licenses.
