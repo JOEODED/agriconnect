@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/agriconnect?currentSchema=agri}
+    username: ${DB_USER:agriconnect}
+    password: ${DB_PASSWORD:agriconnect}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    schemas: agri
+    default-schema: agri
+    create-schemas: true
+app:
+  jwt:
+    secret: ${JWT_SECRET:change-me-to-a-long-random-string-at-least-32-chars}
+    ttl-minutes: 720
+  cors-origin: ${CORS_ORIGIN:http://localhost:5173}

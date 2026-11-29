@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: agriconnect
+      POSTGRES_USER: agriconnect
+      POSTGRES_PASSWORD: agriconnect
+    ports:
+      - '5432:5432'
